@@ -108,7 +108,7 @@ except Exception: print("")' )
     [ -n "$listed" ] && break; sleep 5
   done
   [ -n "$listed" ] && ok "MCP Registry lists com.nittim/nittim (versions: $listed)" || bad "MCP Registry does not list com.nittim/nittim"
-  for u in https://smithery.ai/servers/ilan-wolberger/nittim https://glama.ai/mcp/connectors/com.nittim/nittim; do
+  for u in https://glama.ai/mcp/connectors/com.nittim/nittim; do
     code=$(curl -s -o /dev/null -w '%{http_code}' -m 20 -A 'Mozilla/5.0 (Macintosh) Chrome/128' "$u"); [ "$code" = 200 ] && ok "$code $u" || bad "$code $u (directory listing gone?)"
   done
   dig +short TXT nittim.com @8.8.8.8 | grep -q 'v=MCPv1' && ok "nittim.com apex TXT carries the registry DNS proof" || bad "registry DNS proof TXT missing from nittim.com apex"

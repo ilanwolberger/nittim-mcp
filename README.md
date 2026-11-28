@@ -90,6 +90,16 @@ mkdir -p .cursor/rules && curl -fsSL https://nittim.com/skills/nittim-loop/nitti
 
 **Any other MCP client** — call the `get_loop` tool directly; no install needed.
 
+## Before you ship
+
+Short answers to the questions people ask before launching code an AI helped write:
+
+- [Is my app safe to launch?](https://nittim.com/safe-to-launch)
+- [Is my repo production ready?](https://nittim.com/production-ready)
+- [Has my code leaked API keys?](https://nittim.com/leaked-api-keys)
+- [What to check before you take payments](https://nittim.com/before-you-take-payments)
+- [What a code audit costs](https://nittim.com/code-audit-cost)
+
 ## Learn more
 
 Full reference, for people and for agents: [nittim.com/agents](https://nittim.com/agents)

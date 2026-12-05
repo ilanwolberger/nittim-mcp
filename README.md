@@ -105,6 +105,8 @@ Short answers to the questions people ask before launching code an AI helped wri
 
 Full reference, for people and for agents: [nittim.com/agents](https://nittim.com/agents)
 
+Machine-readable: the [server card](https://nittim.com/api/mcp/server-card) and the [AI catalog](https://nittim.com/.well-known/ai-catalog.json).
+
 ---
 
 Listed on [Glama](https://glama.ai/mcp/connectors/com.nittim/nittim), [cursor.directory](https://cursor.directory/plugins/nittim) and the [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.nittim/nittim).

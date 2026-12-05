@@ -14,5 +14,21 @@
       "type": "streamable-http",
       "url": "https://nittim.com/api/mcp"
     }
+  ],
+  "icons": [
+    {
+      "src": "https://nittim.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://nittim.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
   ]
 }

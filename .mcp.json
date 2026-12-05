@@ -3,7 +3,7 @@
   "mcpServers": {
     "nittim": {
       "type": "streamable-http",
-      "url": "https://nittim.com/api/mcp"
+      "url": "https://nittim.com/api/mcp?src=github"
     }
   }
 }

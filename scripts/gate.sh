@@ -34,8 +34,8 @@ for k in ("name","description","author","homepage","repository","license","keywo
 print("  ✓ name/description/author/homepage/repository/license/keywords identical")
 m=json.load(open(".mcp.json"))
 s=m["mcpServers"]["nittim"]
-assert s["url"]=="https://nittim.com/api/mcp" and s["type"]=="streamable-http", ".mcp.json endpoint changed"
-print("  ✓ .mcp.json points at https://nittim.com/api/mcp (streamable-http)")
+assert s["url"]=="https://nittim.com/api/mcp?src=github" and s["type"]=="streamable-http", ".mcp.json endpoint changed"
+print("  ✓ .mcp.json points at https://nittim.com/api/mcp?src=github (streamable-http)")
 PY
 
 echo "── gate: registry + marketplace manifests ──"
@@ -46,7 +46,7 @@ s=json.load(open("server.json")); m=json.load(open(".claude-plugin/marketplace.j
 bad=[]
 if s["version"]!=v: bad.append(f"server.json version {s['version']} != {v}")
 if s["name"]!="com.nittim/nittim": bad.append("server.json name changed")
-if s["remotes"][0]["url"]!="https://nittim.com/api/mcp": bad.append("server.json remote url changed")
+if s["remotes"][0]["url"]!="https://nittim.com/api/mcp?src=registry": bad.append("server.json remote url changed")
 if len(s["description"])>100: bad.append("server.json description > 100 chars (registry rejects)")
 p=m["plugins"][0]
 if p["version"]!=v or m["metadata"]["version"]!=v: bad.append("marketplace.json version drift")

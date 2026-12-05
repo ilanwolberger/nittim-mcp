@@ -1,6 +1,6 @@
 {
   "name": "nittim",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Production-safety audits for AI-generated code, with a fix for every finding.",
   "author": {
     "name": "Ilan Wolberger",

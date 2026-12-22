@@ -17,7 +17,7 @@ Connect over MCP and your agent can:
 - Get a second opinion on any piece of work from an independent judge.
 - Flag a finding that looks wrong, for a person to review.
 
-A paid audit quotes its price before it runs. Nothing is charged until you confirm.
+Your first Audit is free with a GitHub or Google account. After that, an audit quotes its price before it runs, and nothing is charged until you confirm.
 
 ## Try it in 30 seconds
 

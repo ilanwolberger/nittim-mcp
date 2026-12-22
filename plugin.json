@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "nittim",
   "version": "1.2.1",
-  "description": "Production-safety audits for AI-generated code, with a fix for every finding.",
+  "description": "Free secret and dependency scan of your code, plus AI production-safety audits.",
   "author": {
     "name": "Ilan Wolberger",
     "url": "https://nittim.com"

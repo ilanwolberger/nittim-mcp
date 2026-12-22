@@ -3,7 +3,7 @@
   "name": "com.nittim/nittim",
   "title": "nittim",
   "description": "Free secret and dependency scan of your code, plus AI production-safety audits.",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "websiteUrl": "https://nittim.com",
   "repository": {
     "url": "https://github.com/ilanwolberger/nittim-mcp",

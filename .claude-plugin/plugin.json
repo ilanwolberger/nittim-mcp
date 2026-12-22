@@ -1,6 +1,6 @@
 {
   "name": "nittim",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "description": "Free secret and dependency scan of your code, plus AI production-safety audits.",
   "author": {
     "name": "Ilan Wolberger",

@@ -69,6 +69,12 @@ The free tools work right away, no account needed. Paid tools need a key — min
 
 ## Skills
 
+```
+npx skills add ilanwolberger/nittim-mcp
+```
+
+Your AI wrote it. Have it check its own work before you ship.
+
 `skills/nittim-loop` is a free, local self-review — it walks your assistant
 through [nittim's public checklist](https://nittim.com/selfcheck.md) over a
 repository you own, on your own model, with nothing uploaded. It reads the
